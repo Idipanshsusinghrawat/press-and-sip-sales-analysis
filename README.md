@@ -2,7 +2,7 @@
 
 Analysis of real point-of-sale (POS) bills from **Press and Sip Beverages**, a cold-pressed juice and cafe outlet in Ghaziabad, India. I intern there and helped build the POS billing system this data comes from.
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.svg)
 
 > **Privacy note:** customer names and phone numbers were removed. All rupee amounts are multiplied by a fixed confidential factor, so the real revenue is not disclosed. Trends, ratios and timing patterns are unchanged.
 
@@ -48,7 +48,7 @@ Analysis of real point-of-sale (POS) bills from **Press and Sip Beverages**, a c
 ## Files
 - `analysis.ipynb`: full Python analysis (pandas, matplotlib, seaborn)
 - `analysis_queries.sql`: the same analysis in SQL (aggregations, window functions, self-join)
-- `dashboard.png`: one-page dashboard
+- `dashboard.svg`: one-page dashboard
 
 ## Tools
 Python (pandas, NumPy, matplotlib, seaborn), SQL, Jupyter.
